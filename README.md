@@ -15,14 +15,18 @@ Wisecow is a Bash-based web server that displays random quotes using Fortune and
 ## Project Structure
 
 ```text
-.
+accuknox-wisecow-assessment/
+│
 ├── wisecow.sh
 ├── Dockerfile
 ├── deployment.yaml
 ├── service.yaml
 ├── README.md
+│
+├── problem-statement-2/
+│   ├── system_health.sh
+│   └── app_health_check.sh
+│
 └── .github/
     └── workflows/
         └── docker-build.yml
-# accuknox-wisecow-assessment
-# accuknox-wisecow-assessment
