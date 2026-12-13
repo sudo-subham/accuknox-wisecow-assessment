@@ -25,3 +25,4 @@ Wisecow is a Bash-based web server that displays random quotes using Fortune and
     └── workflows/
         └── docker-build.yml
 # accuknox-wisecow-assessment
+# accuknox-wisecow-assessment
